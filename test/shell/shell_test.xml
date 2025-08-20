@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="3" errors="0" time="">
+  <testsuite name="ShellTest" tests="4" failures="3" errors="0" time="">
+    <testcase name="BasicAdditionTest" classname="ShellTest" time=".001863803">
+    </testcase>
+    <testcase name="HelpOptionTest" classname="ShellTest" time=".001802362">
+        <failure message="预期输出包含: 'Usage:', 实际输出: '=== Math Operations ===
+2 + 3 = 5
+5 - 2 = 3
+4 * 6 = 24
+8 / 2 = 4
+
+=== String Operations ===
+Concatenate 'Hello' and 'World': HelloWorld
+'radar' is palindrome: Yes
+'hello' is palindrome: No
+'A man, a plan, a canal, Panama' is palindrome: Yes', 退出码: 0">=== Math Operations ===
+2 + 3 = 5
+5 - 2 = 3
+4 * 6 = 24
+8 / 2 = 4
+
+=== String Operations ===
+Concatenate 'Hello' and 'World': HelloWorld
+'radar' is palindrome: Yes
+'hello' is palindrome: No
+'A man, a plan, a canal, Panama' is palindrome: Yes</failure>
+    </testcase>
+    <testcase name="VersionOptionTest" classname="ShellTest" time=".001656472">
+        <failure message="预期输出包含: 'Version', 实际输出: '=== Math Operations ===
+2 + 3 = 5
+5 - 2 = 3
+4 * 6 = 24
+8 / 2 = 4
+
+=== String Operations ===
+Concatenate 'Hello' and 'World': HelloWorld
+'radar' is palindrome: Yes
+'hello' is palindrome: No
+'A man, a plan, a canal, Panama' is palindrome: Yes', 退出码: 0">=== Math Operations ===
+2 + 3 = 5
+5 - 2 = 3
+4 * 6 = 24
+8 / 2 = 4
+
+=== String Operations ===
+Concatenate 'Hello' and 'World': HelloWorld
+'radar' is palindrome: Yes
+'hello' is palindrome: No
+'A man, a plan, a canal, Panama' is palindrome: Yes</failure>
+    </testcase>
+    <testcase name="DivisionByZeroTest" classname="ShellTest" time=".001731980">
+        <failure message="预期输出包含: 'Error: Division by zero', 实际输出: '=== Math Operations ===
+2 + 3 = 5
+5 - 2 = 3
+4 * 6 = 24
+8 / 2 = 4
+
+=== String Operations ===
+Concatenate 'Hello' and 'World': HelloWorld
+'radar' is palindrome: Yes
+'hello' is palindrome: No
+'A man, a plan, a canal, Panama' is palindrome: Yes', 退出码: 0">=== Math Operations ===
+2 + 3 = 5
+5 - 2 = 3
+4 * 6 = 24
+8 / 2 = 4
+
+=== String Operations ===
+Concatenate 'Hello' and 'World': HelloWorld
+'radar' is palindrome: Yes
+'hello' is palindrome: No
+'A man, a plan, a canal, Panama' is palindrome: Yes</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
